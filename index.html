@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tina 💛</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+background:#f8f1df;
+font-family:Georgia,serif;
+overflow-x:hidden;
+}
+
+.memory-card{
+transition:0.4s;
+}
+
+.memory-card:hover{
+transform:translateY(-10px) scale(1.02);
+}
+
+.float{
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0px);}
+}
+</style>
+
+</head>
+
+<body class="text-[#7d5a3b]">
+
+<div class="fixed top-10 left-10 text-4xl opacity-40 float">🌸</div>
+<div class="fixed top-20 right-10 text-4xl opacity-40 float">✨</div>
+<div class="fixed bottom-10 left-20 text-4xl opacity-40 float">💛</div>
+
+<section id="lockScreen" class="min-h-screen flex items-center justify-center px-4">
+
+<div class="bg-[#fff7ea] max-w-xl w-full rounded-[40px] p-10 shadow-2xl border border-[#ead2ab] text-center">
+
+<h1 class="text-6xl font-bold italic mb-6">
+For Tina 🌼
+</h1>
+
+<p class="text-xl leading-relaxed mb-8">
+A tiny world made specially for Tina —
+filled with comfort, soft moments,
+happy memories, and reminders of how loved she truly is.
+</p>
+
+<input
+id="password"
+type="password"
+placeholder="Enter passcode"
+class="w-full p-4 rounded-2xl border border-[#d6b98c] mb-5 outline-none text-lg"
+/>
+
+<button
+onclick="unlockGallery()"
+class="bg-[#d9a65a] hover:scale-105 transition-all duration-300 text-white w-full py-4 rounded-2xl text-xl shadow-lg"
+>
+Unlock Memories ✨
+</button>
+
+<p class="mt-5 opacity-70">
+Hint: 1234 🔐
+</p>
+
+</div>
+</section>
+
+<section id="gallery" class="hidden px-6 py-20">
+
+<div class="text-center max-w-4xl mx-auto mb-20">
+<h1 class="text-6xl md:text-7xl font-bold italic mb-6">
+Tina, You Are Sunshine 💛
+</h1>
+
+<p class="text-2xl leading-relaxed">
+This little place exists to remind you how loved,
+appreciated, beautiful, and important you truly are.
+</p>
+</div>
+
+<div class="max-w-3xl mx-auto mb-20">
+<div class="bg-[#fff7ea] p-10 rounded-[35px] shadow-xl border border-[#ead2ab] text-center">
+
+<h2 class="text-4xl font-bold mb-4">
+Daily Reminder 🌸
+</h2>
+
+<p id="dailyMessage" class="text-2xl italic"></p>
+
+</div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo1.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 01</p>
+<p class="text-3xl italic mb-6">“Your playful energy can brighten even the most exhausting days.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">💛 Playful Sunshine</span>
+</div>
+</div>
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo2.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 02</p>
+<p class="text-3xl italic mb-6">“There is something calming about your smile.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">🌸 Soft Soul</span>
+</div>
+</div>
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo3.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 03</p>
+<p class="text-3xl italic mb-6">“You make every moment feel cinematic and unforgettable.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">✨ Main Character Energy</span>
+</div>
+</div>
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo4.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 04</p>
+<p class="text-3xl italic mb-6">“You deserve happiness that stays gently and never leaves.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">🌙 Cute Chaos</span>
+</div>
+</div>
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo5.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 05</p>
+<p class="text-3xl italic mb-6">“The light seems to follow you everywhere you go.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">☀️ Golden Hour</span>
+</div>
+</div>
+
+<div class="memory-card bg-[#fff7ea] rounded-[35px] overflow-hidden shadow-xl border border-[#ead2ab]">
+<img src="photo6.jpg" class="w-full h-[400px] object-cover">
+<div class="p-8">
+<p class="tracking-[5px] text-sm text-[#c48a2e] mb-4">✦ MEMORY 06</p>
+<p class="text-3xl italic mb-6">“Never forget how beautiful your presence is in this world.”</p>
+<span class="bg-[#fff0cf] px-5 py-2 rounded-full border border-[#d8ae6d]">🌼 Unforgettable</span>
+</div>
+</div>
+
+</div>
+
+<div class="max-w-6xl mx-auto mt-28">
+
+<h2 class="text-5xl font-bold text-center italic mb-14">
+Open When... ✨
+</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+<div class="bg-[#fff7ea] rounded-[30px] p-8 shadow-xl text-center">
+<h3 class="text-3xl font-bold mb-4">🌧️ Sad</h3>
+<p class="text-xl">Difficult days never define your worth.</p>
+</div>
+
+<div class="bg-[#fff7ea] rounded-[30px] p-8 shadow-xl text-center">
+<h3 class="text-3xl font-bold mb-4">☁️ Overthinking</h3>
+<p class="text-xl">You do not need everything figured out today.</p>
+</div>
+
+<div class="bg-[#fff7ea] rounded-[30px] p-8 shadow-xl text-center">
+<h3 class="text-3xl font-bold mb-4">🌸 Need a Smile</h3>
+<p class="text-xl">You deserve soft moments and loud laughter.</p>
+</div>
+
+</div>
+</div>
+
+<div class="text-center mt-24 pb-12 text-3xl italic opacity-80">
+Made with 🌼 love, just for Tina.
+</div>
+
+</section>
+
+<script>
+
+const messages = [
+"You are more special than you realize 🌸",
+"Someone out there feels lucky because of you 💛",
+"Your energy makes people feel safe ✨",
+"You deserve rest, happiness, and gentle days ☁️",
+"Even your small smiles matter 🌼"
+];
+
+document.getElementById("dailyMessage").innerText =
+messages[Math.floor(Math.random() * messages.length)];
+
+function unlockGallery(){
+
+const password = document.getElementById("password").value;
+
+if(password === "1234"){
+document.getElementById("lockScreen").style.display = "none";
+document.getElementById("gallery").classList.remove("hidden");
+}else{
+alert("Wrong password 🌧️");
+}
+
+}
+
+</script>
+
+</body>
+</html>
